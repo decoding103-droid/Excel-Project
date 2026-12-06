@@ -24,7 +24,7 @@ The dashboard focuses on AI agent performance, accuracy, response time, token us
 ## Project Status
 🚧 Currently learning, exploring and improving the dashboard as I practise more Excel features.
 
-To download excel -> Click Dashboard.xlsx -> Click View Raw
+TO DOWNLOAD EXCEL -> Click Dashboard.xlsx -> Click View Raw
 
 
 *Note: The dataset used in this project is simulated and created for learning purposes.*
